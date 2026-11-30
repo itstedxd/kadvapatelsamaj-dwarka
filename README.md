@@ -85,7 +85,7 @@ kadvapatelsamaj/
 ---
 
 ### 📞 Contact Details
-- **Phone:** +91 86049 00990
+- **Phone:** +91 90269 18467
 - **Email:** contact@kadvapatelsamaj.net
 - **Address:** Patel Samaj Road, Near T.V. Station, Dwarka, Gujarat – 361335
 - **GPS:** 22.2461705°N, 68.9574118°E

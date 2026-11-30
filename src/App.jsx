@@ -370,14 +370,14 @@ function Navbar({ currentPage, onNavigate, onBook }) {
         ),
         // CTA
         React.createElement('div', { className: 'nav-cta' },
-          React.createElement('a', { className: 'nav-phone', href: 'tel:+918604900990' },
+          React.createElement('a', { className: 'nav-phone', href: 'tel:+919026918467' },
             React.createElement(Icon, { name: 'phone', size: 14 }),
-            ' +91 86049 00990'
+            ' +91 90269 18467'
           ),
           React.createElement('a', {
             className: 'btn btn-gold',
             style: { padding: '10px 20px', fontSize: '12px', textDecoration: 'none' },
-            href: 'tel:+918604900990',
+            href: 'tel:+919026918467',
             onClick: onBook
           }, 'Book Now')
         ),
@@ -404,15 +404,15 @@ function Navbar({ currentPage, onNavigate, onBook }) {
       ),
       React.createElement('a', {
         className: 'btn btn-gold',
-        href: 'tel:+918604900990',
+        href: 'tel:+919026918467',
         style: { textDecoration: 'none' },
         onClick: () => { setMenuOpen(false); onBook(); }
       },
         React.createElement(Icon, { name: 'phone', size: 16 }),
         ' Book Now'
       ),
-      React.createElement('a', { href: 'tel:+918604900990', style: { color: 'var(--clr-gold)', fontWeight: 600, fontSize: 15 } },
-        '📞 +91 86049 00990'
+      React.createElement('a', { href: 'tel:+919026918467', style: { color: 'var(--clr-gold)', fontWeight: 600, fontSize: 15 } },
+        '📞 +91 90269 18467'
       )
     )
   );
@@ -442,7 +442,7 @@ function Hero({ onBook, onNavigate }) {
       React.createElement('div', { className: 'hero-actions' },
         React.createElement('a', {
           className: 'btn btn-gold',
-          href: 'tel:+918604900990',
+          href: 'tel:+919026918467',
           style: { textDecoration: 'none' },
           onClick: onBook
         },
@@ -703,7 +703,7 @@ function RoomCard({ room, onBook, delay }) {
         ),
         React.createElement('a', {
           className: 'room-book-btn',
-          href: 'tel:+918604900990',
+          href: 'tel:+919026918467',
           style: { textDecoration: 'none' },
           onClick: onBook
         }, 'Book Now')
@@ -913,7 +913,7 @@ function Location({ onNavigate, showButton = false }) {
           React.createElement('div', { className: 'location-cards' },
             [
               { icon: 'map-pin',   label: 'Address',   value: 'Patel Samaj Road, Near T.V. Station, Dwarka, Gujarat – 361335', hint: 'GPS: 22.2461705°N, 68.9574118°E' },
-              { icon: 'phone',     label: 'Call Us',   value: '+91 86049 00990',                     hint: 'Reception open 24 hours' },
+              { icon: 'phone',     label: 'Call Us',   value: '+91 90269 18467',                     hint: 'Reception open 24 hours' },
               { icon: 'mail',      label: 'Email',     value: 'contact@kadvapatelsamaj.net',         hint: 'Response within 24 hours' },
               { icon: 'clock',     label: 'Check-in',  value: 'Check-in: 11:00 AM  |  Check-out: 10:00 AM', hint: 'Early check-in subject to availability' },
             ].map((c, i) =>
@@ -966,16 +966,16 @@ function BookingCTA({ onBook }) {
         React.createElement('div', { className: 'booking-cta-actions' },
           React.createElement('a', {
             className: 'btn btn-white',
-            href: 'tel:+918604900990',
+            href: 'tel:+919026918467',
             style: { textDecoration: 'none' },
             onClick: onBook
           },
             React.createElement(Icon, { name: 'phone', size: 16 }),
-            ' Call +91 86049 00990'
+            ' Call +91 90269 18467'
           ),
           React.createElement('a', {
             className: 'btn btn-outline',
-            href: 'https://wa.me/918604900990?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20at%20Uma%20Atithi%20Gruh%20Dwarka.',
+            href: 'https://wa.me/919026918467?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20at%20Uma%20Atithi%20Gruh%20Dwarka.',
             target: '_blank',
             rel: 'noopener noreferrer',
             style: { borderColor: 'white', color: 'white', textDecoration: 'none' }
@@ -1017,7 +1017,7 @@ function Contact() {
           React.createElement('h3', { style: { fontFamily: 'var(--ff-display)', fontSize: '22px', fontWeight: 600, marginBottom: '20px', color: 'var(--clr-deep)' } }, 'Contact Information'),
           React.createElement('div', { className: 'contact-cards' },
             [
-              { icon: 'phone',   label: 'Phone (Calling & Booking)', value: '+91 86049 00990', hint: '24-hour reception desk' },
+              { icon: 'phone',   label: 'Phone (Calling & Booking)', value: '+91 90269 18467', hint: '24-hour reception desk' },
               { icon: 'mail',    label: 'Email',                     value: 'contact@kadvapatelsamaj.net', hint: 'Response within 24 hours' },
               { icon: 'map-pin', label: 'Address',                   value: 'Patel Samaj Road, Near T.V. Station, Dwarka, Gujarat 361335', hint: 'GPS: 22.2461°N, 68.9574°E' },
             ].map((c, i) =>
@@ -1029,7 +1029,7 @@ function Contact() {
                   React.createElement('div', { className: 'contact-label' }, c.label),
                   React.createElement('div', { className: 'contact-value' },
                     c.label.includes('Phone')
-                      ? React.createElement('a', { href: 'tel:+918604900990', style: { color: 'inherit', textDecoration: 'none' } }, c.value)
+                      ? React.createElement('a', { href: 'tel:+919026918467', style: { color: 'inherit', textDecoration: 'none' } }, c.value)
                       : c.label.includes('Email')
                         ? React.createElement('a', { href: 'mailto:contact@kadvapatelsamaj.net', style: { color: 'inherit', textDecoration: 'none' } }, c.value)
                         : c.value
@@ -1048,7 +1048,7 @@ function Contact() {
               'Prefer messaging? Chat directly with our manager on WhatsApp for quick confirmation and room photos.'
             ),
             React.createElement('a', {
-              href: `https://wa.me/918604900990?text=${whatsappMsg}`,
+              href: `https://wa.me/919026918467?text=${whatsappMsg}`,
               target: '_blank',
               rel: 'noopener noreferrer',
               className: 'btn btn-gold',
@@ -1066,7 +1066,7 @@ function Contact() {
               ),
               React.createElement('div', { className: 'form-group' },
                 React.createElement('label', { className: 'form-label' }, 'Phone *'),
-                React.createElement('input', { type: 'tel', name: 'phone', className: 'form-input', placeholder: '+91 86049 00990', required: true, value: formState.phone, onChange: handleChange })
+                React.createElement('input', { type: 'tel', name: 'phone', className: 'form-input', placeholder: '+91 90269 18467', required: true, value: formState.phone, onChange: handleChange })
               )
             ),
             React.createElement('div', { className: 'form-group' },
@@ -1181,7 +1181,7 @@ function Footer({ onNavigate }) {
         React.createElement('div', null,
           React.createElement('div', { className: 'footer-heading' }, 'Contact Desk'),
           React.createElement('div', { className: 'footer-links' },
-            React.createElement('a', { href: 'tel:+918604900990' }, '📞 +91 86049 00990'),
+            React.createElement('a', { href: 'tel:+919026918467' }, '📞 +91 90269 18467'),
             React.createElement('a', { href: 'mailto:contact@kadvapatelsamaj.net' }, '✉️ contact@kadvapatelsamaj.net'),
             React.createElement('span', { style: { color: 'rgba(255,255,255,0.4)', fontSize: 13, lineHeight: 1.6 } }, 'Patel Samaj Road, Near T.V. Station, Dwarka, Gujarat 361335')
           )
@@ -1231,19 +1231,19 @@ function BackToTop() {
 // ─── WHATSAPP FLOAT ───────────────────────────────────────────
 function WhatsAppFloat() {
   return React.createElement('a', {
-    href: 'https://wa.me/918604900990?text=Hello%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Uma%20Atithi%20Gruh%20Dwarka.',
+    href: 'https://wa.me/919026918467?text=Hello%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Uma%20Atithi%20Gruh%20Dwarka.',
     target: '_blank',
     rel: 'noopener noreferrer',
     className: 'whatsapp-float-btn',
-    'aria-label': 'Chat with Uma Atithi Gruh on WhatsApp: +91 86049 00990',
-    title: 'Chat on WhatsApp: +91 86049 00990'
+    'aria-label': 'Chat with Uma Atithi Gruh on WhatsApp: +91 90269 18467',
+    title: 'Chat on WhatsApp: +91 90269 18467'
   },
     React.createElement('span', { className: 'whatsapp-float-icon-wrap' },
       React.createElement(Icon, { name: 'whatsapp', size: 20 })
     ),
     React.createElement('span', { className: 'whatsapp-float-text' },
       React.createElement('span', { className: 'whatsapp-float-label' }, 'Chat on WhatsApp'),
-      React.createElement('span', { className: 'whatsapp-float-num' }, '+91 86049 00990')
+      React.createElement('span', { className: 'whatsapp-float-num' }, '+91 90269 18467')
     )
   );
 }
@@ -1562,7 +1562,7 @@ function ContactPage({ onBook, onHome }) {
   const faqs = [
     {
       q: 'How do I book a room at Uma Atithi Gruh?',
-      a: 'You can book directly by calling our 24/7 reception desk at +91 86049 00990 or by messaging us on WhatsApp. We confirm room availability and tariff immediately.'
+      a: 'You can book directly by calling our 24/7 reception desk at +91 90269 18467 or by messaging us on WhatsApp. We confirm room availability and tariff immediately.'
     },
     {
       q: 'How far is the guest house from Dwarkadhish Temple?',
@@ -1683,7 +1683,7 @@ function App() {
   }, []);
 
   const handleBookCall = useCallback(() => {
-    window.location.href = 'tel:+918604900990';
+    window.location.href = 'tel:+919026918467';
   }, []);
 
   const renderCurrentPage = () => {
